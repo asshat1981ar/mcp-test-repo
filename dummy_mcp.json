@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "my-dummy-server": {
+      "transport": "http",
+      "url": "http://localhost:9000",
+      "prompts": {
+        "greet": {
+          "description": "Greets the given name.",
+          "parameters": [
+            {"name": "name", "type": "string", "description": "Name to greet"}
+          ]
+        },
+        "echo": {
+          "description": "Echoes the input message.",
+          "parameters": [
+            {"name": "message", "type": "string", "description": "Message to echo"}
+          ]
+        }
+      }
+    }
+  }
+}
